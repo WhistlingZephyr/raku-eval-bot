@@ -1,0 +1,32 @@
+{
+  "name": "raku-eval-bot",
+  "version": "0.2.0",
+  "description": "",
+  "main": "app.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --env-file-if-exists=.env src/app.ts",
+    "dev": "node --env-file-if-exists=.env --watch src/app.ts",
+    "check": "biome check",
+    "format": "biome biome check write"
+  },
+  "keywords": [],
+  "author": "WhistlingZephyr",
+  "license": "MIT",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "tio.js": "^4.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11"
+  }
+}
